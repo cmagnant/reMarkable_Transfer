@@ -4,8 +4,17 @@ Upload PDF books from your computer to a [reMarkable](https://remarkable.com/) t
 
 ## Requirements
 
-- reMarkable tablet with SSH enabled (e.g. **Settings → Storage → USB web interface** when connected by USB)
+- reMarkable tablet with SSH enabled
 - Python 3.8+
+
+## Enabling SSH on the reMarkable
+
+This script needs SSH access to the tablet. **Follow the reMarkable’s official instructions** for turning on SSH:
+
+- **USB:** On the tablet go to **Settings → Storage → USB web interface** and enable it when connected by cable (the tablet gets a fixed IP, often `10.11.99.1`).
+- **Wi‑Fi (WLAN):** To use the script over Wi‑Fi instead of USB, use the reMarkable help/settings flow for **enabling SSH via WLAN** (e.g. **Settings → Help → General information → Copyrights and licenses** or the equivalent in your firmware). That flow explains how to turn on SSH over Wi‑Fi and may show the tablet’s IP.
+
+Use the IP and password from the tablet’s instructions in `config.json` (`TABLET_IP` and `TABLET_PASSWORD`). Without SSH enabled (USB or WLAN), the script cannot connect.
 
 ## Setup
 
