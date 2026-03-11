@@ -1,0 +1,8 @@
+{
+    "TABLET_IP": "10.11.99.1",
+    "TABLET_PASSWORD": "your_password_here",
+    "TABLET_USER": "root",
+    "BOOKS_FOLDER": "BOOKS_FOLDER",
+    "XOCHITL_DIR": "XOCHITL_DIR",
+    "RESTART_XOCHITL_AFTER_UPLOAD": true
+}
